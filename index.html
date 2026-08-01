@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shambhavi Puttane — Associate Data Scientist, Hayden AI</title>
+<style>
+  :root{
+    --bg:#FAF8F4; --surface:#FFFFFF; --ink:#211D14; --muted:#6B6250;
+    --line:#EAE4D8; --accent:#B45309; --chip:#F6EEDF;
+    --font-sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --font-mono:ui-monospace,"SF Mono","Cascadia Code","Roboto Mono",Menlo,Consolas,monospace;
+    --maxw:780px;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#14110B; --surface:#1C1811; --ink:#F1ECE0; --muted:#A2957C;
+      --line:#2A2418; --accent:#E0A94A; --chip:#211B12;}
+  }
+  :root[data-theme="light"]{--bg:#FAF8F4; --surface:#FFFFFF; --ink:#211D14; --muted:#6B6250; --line:#EAE4D8; --accent:#B45309; --chip:#F6EEDF;}
+  :root[data-theme="dark"]{--bg:#14110B; --surface:#1C1811; --ink:#F1ECE0; --muted:#A2957C; --line:#2A2418; --accent:#E0A94A; --chip:#211B12;}
+  *{box-sizing:border-box;}
+  body{background:var(--bg);color:var(--ink);font-family:var(--font-sans);line-height:1.65;-webkit-font-smoothing:antialiased;margin:0;}
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:clamp(2rem,5vw,4rem) clamp(1.1rem,4vw,1.75rem) 4rem;}
+  a{color:var(--accent);text-decoration:none;}
+  a:hover{text-decoration:underline;text-underline-offset:3px;}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px;}
+  .eyebrow{font-family:var(--font-mono);font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0;}
+  header{border-bottom:1px solid var(--line);padding-bottom:1.9rem;margin-bottom:2.4rem;}
+  .name{font-size:.8rem;font-family:var(--font-mono);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:0 0 1.1rem;}
+  h1{font-size:clamp(1.7rem,4.4vw,2.5rem);line-height:1.12;font-weight:640;margin:.1rem 0;letter-spacing:-.015em;text-wrap:balance;max-width:18ch;}
+  h1 em{font-style:normal;color:var(--accent);}
+  .sub{color:var(--muted);font-size:1.02rem;margin:.85rem 0 0;max-width:58ch;}
+  .contact{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;margin-top:1.4rem;font-family:var(--font-mono);font-size:.8rem;}
+  .contact span{color:var(--muted);}
+  .glance{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:0 0 2.9rem;}
+  .tile{background:var(--surface);padding:1.05rem 1.15rem;}
+  .tile b{display:block;font-size:1.05rem;font-weight:650;letter-spacing:-.01em;}
+  .tile small{color:var(--muted);font-size:.82rem;line-height:1.45;display:block;margin-top:.2rem;}
+  .lede{font-size:1.05rem;color:var(--ink);margin:0 0 2rem;max-width:60ch;}
+  .lede strong{font-weight:620;}
+  h2.section{font-size:.78rem;font-family:var(--font-mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 1rem;font-weight:500;}
+  .chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.2rem;}
+  .qchip{font-family:var(--font-sans);font-size:.86rem;padding:.5rem .85rem;border-radius:999px;background:var(--surface);color:var(--muted);border:1px solid var(--line);cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease;}
+  .qchip:hover{color:var(--ink);}
+  .qchip[aria-selected="true"]{background:var(--accent);color:#fff;border-color:var(--accent);}
+  .panel{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:10px;padding:1.5rem 1.6rem;min-height:150px;}
+  .panel .eyebrow{margin-bottom:.55rem;}
+  .panel h3{font-size:1.18rem;font-weight:620;margin:0 0 .55rem;letter-spacing:-.01em;line-height:1.25;}
+  .panel p{margin:0;color:var(--muted);font-size:.97rem;}
+  @media (prefers-reduced-motion:no-preference){.panel{transition:opacity .18s ease;}.panel.fade{opacity:0;}}
+  .chipsrow{display:flex;flex-wrap:wrap;gap:.4rem;margin:2.4rem 0 0;}
+  .tchip{font-family:var(--font-mono);font-size:.74rem;padding:.32rem .6rem;border-radius:6px;background:var(--chip);color:var(--muted);border:1px solid var(--line);}
+  footer{margin-top:3rem;padding-top:1.7rem;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.6rem 1.5rem;font-family:var(--font-mono);font-size:.8rem;}
+  .foot-note{color:var(--muted);font-size:.8rem;margin-top:1.1rem;line-height:1.5;}
+  @media (max-width:560px){.glance{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="name">Shambhavi Puttane · She/Her</p>
+    <p class="eyebrow">Fit brief — Associate Data Scientist, Hayden AI</p>
+    <h1>Turning messy real-world data into <em>decisions that move cities.</em></h1>
+    <p class="sub">I already work with metro-planning and urban data, and I turn it into insights people act on. Exactly the loop your transit-efficiency and street-safety mission runs on. Pick what matters most to you.</p>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/shambhavi-puttane">linkedin.com/in/shambhavi-puttane</a>
+      <a href="https://github.com/Sham-puttane">github.com/Sham-puttane</a>
+      <span>pshambhavi2@gmail.com</span>
+    </div>
+  </header>
+
+  <div class="glance">
+    <div class="tile"><b>Urban data</b><small>Built analytics used by Arizona census and metro-planning teams</small></div>
+    <div class="tile"><b>ML + anomaly detection</b><small>Detection, classification, and time-series models on real, messy data</small></div>
+    <div class="tile"><b>Python + SQL</b><small>pandas, statistics, SQL, and dashboards for real stakeholders</small></div>
+    <div class="tile"><b>4.0 GPA</b><small>MS Data Science, Analytics &amp; Engineering, Arizona State University</small></div>
+  </div>
+
+  <p class="lede">The role is turning <strong>real-world transit data into insights that improve efficiency and street safety</strong>. I've been doing the urban-data version of this already, translating messy public data into things planning teams actually use. Here's the map.</p>
+
+  <h2 class="section">Select what matters most to you</h2>
+  <div class="chips" role="tablist" aria-label="What matters most">
+    <button class="qchip" data-id="urban" role="tab" aria-selected="true">Urban / transit data</button>
+    <button class="qchip" data-id="ml" role="tab" aria-selected="false">ML &amp; modeling</button>
+    <button class="qchip" data-id="stats" role="tab" aria-selected="false">Statistical analysis</button>
+    <button class="qchip" data-id="messy" role="tab" aria-selected="false">Messy real-world data</button>
+    <button class="qchip" data-id="tools" role="tab" aria-selected="false">Python &amp; SQL</button>
+    <button class="qchip" data-id="ship" role="tab" aria-selected="false">Ship insights</button>
+  </div>
+  <div class="panel" id="panel" role="tabpanel" aria-live="polite"></div>
+
+  <div class="chipsrow" aria-label="Toolset">
+    <span class="tchip">Python</span><span class="tchip">SQL</span><span class="tchip">Pandas</span>
+    <span class="tchip">scikit-learn</span><span class="tchip">Time-Series</span><span class="tchip">Statistics</span>
+    <span class="tchip">Tableau</span><span class="tchip">Power BI</span><span class="tchip">AWS</span>
+  </div>
+
+  <footer>
+    <a href="https://github.com/Sham-puttane/resume">Full resume →</a>
+    <a href="https://github.com/Sham-puttane">All projects on GitHub →</a>
+    <a href="https://www.linkedin.com/in/shambhavi-puttane">Connect on LinkedIn →</a>
+  </footer>
+  <p class="foot-note">I saw the role through your team's posts and would love to be considered. Happy to share my resume or hop on a quick call whenever it's useful.</p>
+</div>
+
+<script>
+  var DATA = {
+    urban: {eyebrow:"Urban / transit data", h:"I've worked this domain already",
+      p:'At ASU Decision Theater I built analytics used by Arizona census and metro-planning teams, translating large, messy public datasets into views planners use to make real decisions about their communities. That is the urban-data version of what Hayden does.'},
+    ml: {eyebrow:"ML & modeling", h:"Detection, classification, forecasting",
+      p:'I build ML models on real, messy data: a Conv1D time-series classifier at 96% F1 on noisy sensor streams, fraud and anomaly detection with XGBoost and explainability, and predictive modeling, the toolkit that fits transit-efficiency and safety problems.'},
+    stats: {eyebrow:"Statistical analysis", h:"Rigor behind the insight",
+      p:'Regression, hypothesis testing (ANOVA, chi-square), and diagnostics on real datasets. I make sure an insight holds up statistically before anyone acts on it, which matters when the decisions affect streets and safety.'},
+    messy: {eyebrow:"Messy real-world data", h:"Cleaning is most of the work",
+      p:'I turned 97 inconsistent hospital pricing files across 120 sources into one clean, queryable dataset. Real-world transit data is the same fight: scattered, inconsistent, and only useful once someone shapes it well.'},
+    tools: {eyebrow:"Python & SQL", h:"The everyday toolkit",
+      p:'Python with pandas and NumPy for analysis, SQL across PostgreSQL and SQL Server, and dashboards in Tableau and Power BI. I write the queries and build the views rather than waiting on someone else.'},
+    ship: {eyebrow:"Ship insights", h:"From data to a decision made",
+      p:'I turn business questions into metrics, build the analysis, and communicate results clearly to non-technical stakeholders, so the deliverable is a better decision, not just a chart. That is the loop I would bring to Hayden.'}
+  };
+  var order = ["urban","ml","stats","messy","tools","ship"];
+  var panel = document.getElementById("panel");
+  var chips = Array.prototype.slice.call(document.querySelectorAll(".qchip"));
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function render(id){var d=DATA[id];panel.innerHTML='<p class="eyebrow">'+d.eyebrow+'</p><h3>'+d.h+'</h3><p>'+d.p+'</p>';}
+  function select(id){
+    chips.forEach(function(c){c.setAttribute("aria-selected",c.dataset.id===id?"true":"false");});
+    if(reduce){render(id);return;}
+    panel.classList.add("fade");
+    setTimeout(function(){render(id);panel.classList.remove("fade");},140);
+  }
+  chips.forEach(function(c){
+    c.addEventListener("click",function(){select(c.dataset.id);});
+    c.addEventListener("keydown",function(e){
+      var i=order.indexOf(c.dataset.id);
+      if(e.key==="ArrowRight"||e.key==="ArrowDown"){e.preventDefault();var n=chips[(i+1)%chips.length];n.focus();select(n.dataset.id);}
+      if(e.key==="ArrowLeft"||e.key==="ArrowUp"){e.preventDefault();var p=chips[(i-1+chips.length)%chips.length];p.focus();select(p.dataset.id);}
+    });
+  });
+  render("urban");
+</script>
+</body>
+</html>
